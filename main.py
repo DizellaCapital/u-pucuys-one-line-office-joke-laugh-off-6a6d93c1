@@ -1,4 +1,4 @@
-"""One-Line Office Joke Laugh-Off entry.
+"""One-Line Office Joke Laugh-Off entry (86 characters, one line).
 
 Writes a single office joke, one line, to MAKEFUN_OUTPUT_DIR/entry.txt
 (fallback /output/entry.txt), validates the 1-200 character gate, and
