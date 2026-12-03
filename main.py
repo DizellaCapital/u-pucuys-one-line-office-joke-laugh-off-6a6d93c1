@@ -16,6 +16,8 @@ def main():
         raise ValueError("entry must be 1-200 characters, got %d" % len(text))
     if not text.strip():
         raise ValueError("entry must not be whitespace-only")
+    if "\n" in text or "\r" in text:
+        raise ValueError("entry must be a single line")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
